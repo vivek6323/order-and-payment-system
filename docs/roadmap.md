@@ -12,7 +12,7 @@ Plain Java domain modelling in the order-and-payment codebase: OOP, collections,
 
 | Step | Topic | Status |
 |---:|---|---|
-| 1 | OOP and the JVM | Planned |
+| 1 | OOP and the JVM | 🔨 In progress — Issue #3, branch `feature/topic-01-bank-account` |
 | 2 | Nested, Inner, Local and Anonymous Classes in Depth: Ownership and Capture in the Order-and-Payment System | Planned |
 | 3 | Exception Handling in Depth: When a Payment Timeout Is Not a Failure | Planned |
 | 4 | Garbage Collection and JVM Memory in Depth: Heap Generations, G1 and ZGC, and Debugging OutOfMemoryError in the Order-and-Payment System | Planned |
